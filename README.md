@@ -1,6 +1,6 @@
 # Raggen7 Skjermstudio
 
-**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Skjermstudio/releases/latest)** · v2.29.0
+**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Skjermstudio/releases/latest)** · v2.29.1
 
 ![Raggen7 Skjermstudio, screenshot 1](bilder/rutenett.webp)
 
