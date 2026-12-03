@@ -1,4 +1,4 @@
-# Raggen7 Skjermstudio
+# Raggen7 Skjermstudio (Screen Studio)
 
 **[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Skjermstudio/releases/latest)** · v2.29.1
 
