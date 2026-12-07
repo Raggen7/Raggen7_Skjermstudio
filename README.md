@@ -1,6 +1,8 @@
 # Raggen7 Skjermstudio (Screen Studio)
 
-**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Skjermstudio/releases/latest)** · v2.33.0
+**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Skjermstudio/releases/latest)** · v2.35.0
+
+[![📖 Manual](https://img.shields.io/badge/%F0%9F%93%96_Manual-00c8ff?style=for-the-badge)](https://raggen7.github.io/amsmonitor_manual.html)
 
 ![Raggen7 Skjermstudio, screenshot 1](bilder/rutenett.webp)
 
