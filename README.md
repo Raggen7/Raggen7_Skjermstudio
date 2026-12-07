@@ -1,8 +1,10 @@
 # Raggen7 Skjermstudio (Screen Studio)
 
-**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Skjermstudio/releases/latest)** · v2.35.0
+**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Skjermstudio/releases/latest)** · v2.35.1
 
-[![📖 Manual](https://img.shields.io/badge/%F0%9F%93%96_Manual-00c8ff?style=for-the-badge)](https://raggen7.github.io/amsmonitor_manual.html)
+[![▶ Video](https://img.shields.io/badge/%E2%96%B6_Video-ff0000?style=for-the-badge)](https://raggen7.github.io/video/skjermstudio.mp4)
+
+[![📖 Manual](https://img.shields.io/badge/%F0%9F%93%96_Manual-00c8ff?style=for-the-badge)](https://raggen7.github.io/skjermstudio_manual.html)
 
 ![Raggen7 Skjermstudio, screenshot 1](bilder/rutenett.webp)
 
@@ -12,18 +14,12 @@ Skjermopptak med lyd og zoom, og et avansert utklippsverktøy i samme program.
 
 Ta opp skjermen, et vindu eller et område med lyd, og zoom inn på det du viser, underveis eller etterpå. Med Raggen7 Klipp tar du utklipp med én hurtigtast og får et helt tegneprogram: frihånd som rettes opp til pene figurer, tekst, sladding, nummer, beskjæring og tekstlesing. Perfekt til veiledninger, demoer, dokumentasjon og korte videoer.
 ## Dette kan programmet
-- Opptak av skjerm, vindu eller område med lyd fra PC-en og mikrofonen, tydelig musepeker og klikkmarkering
-- Zoom til musa med én tast, eller automatisk der du klikker, og legg på zoom etter at opptaket er ferdig
-- Lagres som MP4, MKV, AVI eller WEBM, i blått, mørkt eller lyst tema, på norsk og engelsk
-- Klipp: utklipp med én hurtigtast som kopieres og lagres med en gang, med valgfri ventetid, et område, et vindu eller hele skjermen
-- Hurtigpenn: skrible rett på bildet, hold pennen i ro, og streken rettes opp til linje, pil, buepil, hake, bue, sirkel, rektangel, trekant, hjerte eller stjerne
-- Tegn med penn, tusj, linjer, piler, bobler, kryss, hake, stjerne og nummer, i valgfri farge og tykkelse
-- Tekst med valgfri skrift, størrelse, fet, kursiv, understrek, kontur og felt bak teksten
-- Les tekst i bildet: kopier tekst eller tabeller, marker eller sladd ord, e-postadresser og nummer
-- Sladd hemmeligheter, beskjær, sett inn bilder, vri og dupliser figurer, og velg flere figurer samtidig
-- Flytende verktøypanel som du kan flytte hvor du vil, med angre og gjør om
-- Bildeserier: ta bilder automatisk fra hvert 0,1 sekund, hver serie i egen mappe
-- Konverter markert tekst i hvilket som helst program til stor forbokstav, små eller STORE bokstaver
+- Opptak av skjerm, vindu eller område med lyd og tydelig musepeker, lagret som MP4, MKV, AVI eller WEBM
+- Zoom til musa med én tast eller automatisk der du klikker, også etter at opptaket er ferdig
+- Utklipp med én hurtigtast, kopiert og lagret med en gang
+- Hurtigpenn: skrible på bildet, hold pennen i ro, og streken blir en pen pil, sirkel, boks eller stjerne
+- Tekst, nummer, sladding og beskjæring, og les teksten ut av bildet
+- Vis utklipp: se alt du har kopiert, og rediger eller sett det rett inn i bildet
 
 ### 👉 [Last ned og test Raggen7 Skjermstudio](https://github.com/Raggen7/Raggen7_Skjermstudio/releases/latest)
 Prøv det på din egen PC.
@@ -49,18 +45,12 @@ Screen recording with audio and zoom, plus an advanced snipping tool in one app.
 
 Record the screen, a window or an area with audio, and zoom in on what you show, live or afterwards. With Raggen7 Klipp you snip with one hotkey and get a full annotation editor: freehand that is straightened into clean shapes, text, redaction, numbers, cropping and text reading. Perfect for tutorials, demos, documentation and short videos.
 ## What it does
-- Record the screen, a window or an area with audio from the PC and the microphone, a clear mouse pointer and click highlights
-- Zoom to the mouse with one key, or automatically where you click, and add zoom after the recording is finished
-- Saved as MP4, MKV, AVI or WEBM, in blue, dark or light theme, in Norwegian and English
-- Klipp: snip with one hotkey, copied and saved at once, with an optional delay, an area, a window or the whole screen
-- Quick pen: scribble straight on the picture, hold the pen still, and the stroke is straightened into a line, arrow, curved arrow, check mark, arc, circle, rectangle, triangle, heart or star
-- Draw with pen, marker, lines, arrows, speech bubbles, crosses, check marks, stars and numbers, in any colour and thickness
-- Text with your choice of font, size, bold, italic, underline, outline and a box behind the text
-- Read text in the picture: copy text or tables, highlight or redact words, e-mail addresses and numbers
-- Redact secrets, crop, insert pictures, rotate and duplicate shapes, and select several shapes at once
-- A floating tool panel you can move anywhere, with undo and redo
-- Picture series: take pictures automatically from every 0.1 seconds, each series in its own folder
-- Convert marked text in any program to sentence case, lower case or UPPER CASE
+- Record the screen, a window or an area with audio and a clear mouse pointer, saved as MP4, MKV, AVI or WEBM
+- Zoom to the mouse with one key or automatically where you click, even after the recording is finished
+- Snip with one hotkey, copied and saved at once
+- Quick pen: scribble on the picture, hold still, and the stroke becomes a clean arrow, circle, box or star
+- Text, numbers, redaction and cropping, and read the text out of the picture
+- Clipboard history: see everything you have copied, then edit it or drop it straight into the picture
 
 ### 👉 [Download and try Raggen7 Skjermstudio](https://github.com/Raggen7/Raggen7_Skjermstudio/releases/latest)
 Try it on your own PC.
