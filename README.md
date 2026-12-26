@@ -1,10 +1,10 @@
 # Raggen7 Skjermstudio (Screen Studio)
 
-**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Skjermstudio/releases/latest)** · v2.36.0
+**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Skjermstudio/releases/latest)** · v2.37.0
 
 [![▶ Video](https://img.shields.io/badge/%E2%96%B6_Video-ff0000?style=for-the-badge)](https://raggen7.github.io/video/skjermstudio.mp4)
 
-[![📖 Manual](https://img.shields.io/badge/%F0%9F%93%96_Manual-00c8ff?style=for-the-badge)](https://raggen7.github.io/pckontroll_manual.html)
+[![📖 Manual](https://img.shields.io/badge/%F0%9F%93%96_Manual-00c8ff?style=for-the-badge)](https://raggen7.github.io/skjermstudio_manual.html)
 
 ![Raggen7 Skjermstudio, screenshot 1](bilder/rutenett.webp)
 
