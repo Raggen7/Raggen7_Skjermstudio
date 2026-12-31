@@ -1,6 +1,6 @@
 # Raggen7 Skjermstudio (Screen Studio)
 
-**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Skjermstudio/releases/latest)** · v2.38.1
+**[⬇ Last ned og test / Download and try it](https://github.com/Raggen7/Raggen7_Skjermstudio/releases/latest)** · v2.40.0
 
 [![▶ Video](https://img.shields.io/badge/%E2%96%B6_Video-ff0000?style=for-the-badge)](https://raggen7.github.io/video/skjermstudio.mp4)
 
@@ -14,7 +14,7 @@ Skjermopptak med lyd og zoom, og et avansert utklippsverktøy i samme program.
 
 Ta opp skjermen, et vindu eller et område med lyd, og zoom inn på det du viser, underveis eller etterpå. Med Raggen7 Klipp tar du utklipp med én hurtigtast og får et helt tegneprogram: frihånd som rettes opp til pene figurer, tekst, sladding, nummer, beskjæring og tekstlesing. Perfekt til veiledninger, demoer, dokumentasjon og korte videoer.
 ## Dette kan programmet
-- Opptak av skjerm, vindu eller område med lyd og tydelig musepeker, lagret som MP4, MKV, AVI eller WEBM
+- Opptak av skjerm, vindu eller område med lyd og tydelig musepeker, eller bare lyd til MP3, WAV, FLAC og flere
 - Zoom til musa med én tast eller automatisk der du klikker, også etter at opptaket er ferdig
 - Utklipp med én hurtigtast, kopiert og lagret med en gang
 - Hurtigpenn: skrible på bildet, hold pennen i ro, og streken blir en pen pil, sirkel, boks eller stjerne
@@ -45,7 +45,7 @@ Screen recording with audio and zoom, plus an advanced snipping tool in one app.
 
 Record the screen, a window or an area with audio, and zoom in on what you show, live or afterwards. With Raggen7 Klipp you snip with one hotkey and get a full annotation editor: freehand that is straightened into clean shapes, text, redaction, numbers, cropping and text reading. Perfect for tutorials, demos, documentation and short videos.
 ## What it does
-- Record the screen, a window or an area with audio and a clear mouse pointer, saved as MP4, MKV, AVI or WEBM
+- Record the screen, a window or an area with audio and a clear mouse pointer, or audio only to MP3, WAV, FLAC and more
 - Zoom to the mouse with one key or automatically where you click, even after the recording is finished
 - Snip with one hotkey, copied and saved at once
 - Quick pen: scribble on the picture, hold still, and the stroke becomes a clean arrow, circle, box or star
